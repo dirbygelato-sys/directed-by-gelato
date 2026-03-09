@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>À Propos - Directed by Gelato</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .about-section {
+            padding: 100px 40px;
+            max-width: 900px;
+            margin: 0 auto;
+            margin-top: 80px;
+        }
+
+        .about-section h1 {
+            font-size: 48px;
+            font-weight: 700;
+            margin-bottom: 50px;
+            letter-spacing: 1px;
+        }
+
+        .about-content {
+            font-size: 18px;
+            line-height: 1.8;
+            color: var(--gray);
+        }
+
+        .about-content p {
+            margin-bottom: 30px;
+        }
+
+        .about-content strong {
+            color: var(--white);
+        }
+
+        .about-links {
+            margin-top: 60px;
+            padding-top: 40px;
+            border-top: 1px solid var(--gray);
+        }
+
+        .about-links h3 {
+            font-size: 16px;
+            margin-bottom: 20px;
+        }
+
+        .contact-info {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            font-size: 14px;
+        }
+
+        .contact-info a {
+            color: var(--white);
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .contact-info a:hover {
+            color: var(--gray);
+        }
+    </style>
+</head>
+<body>
+    <!-- HEADER/NAV -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">Directed by Gelato</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="#about">À Propos</a></li>
+                <li><a href="index.html#showreel">Showreel</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="about-section">
+        <h1>À Propos</h1>
+        
+        <div class="about-content">
+            <p>
+                <strong>Réalisateur indépendant.</strong>
+            </p>
+            
+            <p>
+                Spécialiste en cinéma urbain et storytelling visuel.
+            </p>
+            
+            <p>
+                Du concept à la livraison, je produis du contenu cinématique qui résonne.
+            </p>
+        </div>
+
+        <div class="about-links">
+            <h3>Contacte-moi</h3>
+            <div class="contact-info">
+                <a href="mailto:infobygelato@gmail.com">📧 infobygelato@gmail.com</a>
+                <a href="https://instagram.com/drctd_by_gelato" target="_blank">📱 @drctd_by_gelato</a>
+                <a href="contact.html" class="cta-button" style="width: fit-content; margin-top: 20px;">Envoyer un message</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 Directed by Gelato | Made with ✨</p>
+        <div class="footer-links">
+            <a href="https://instagram.com/drctd_by_gelato" target="_blank">Instagram</a>
+            <a href="mailto:infobygelato@gmail.com">Email</a>
+        </div>
+    </footer>
+</body>
+</html>
